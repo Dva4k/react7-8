@@ -1,0 +1,54 @@
+.card {
+  --background: linear-gradient(to left, #f7ba2b 0%, #ea5358 100%);
+  width: 250px;        
+  min-height: 330px;   
+  padding: 15px;       
+  border-radius: 1rem;
+  overflow: hidden;
+  background: var(--background);
+  position: relative;
+  z-index: 1;
+  display: left;
+  flex-direction: column;  
+  gap: 8px;                 
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  top: 300px;
+  left: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  transform: scale(0.8);
+  filter: blur(25px);
+  background: var(--background);
+  z-index: -1;
+  transition: opacity 0.5s;
+}
+
+
+.title {
+  --color: #0b44c0;
+  color: var(--color);
+  padding: 12px;
+  border-radius: 0.7rem;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-align: center;
+  transition: color 0.5s;
+}
+
+
+
+.text {
+  margin: 4px 0;       
+  font-size: 18px;         
+  font-weight: 600;         
+  line-height: 1.6;         
+  color: #000000;
+  border-bottom: 1px solid #ccc;  
+  padding-bottom: 2px;      
+}
+
